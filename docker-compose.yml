@@ -17,7 +17,7 @@ services:
       retries: 12
 
   waline:
-    image: lizheming/waline:1.43.9@sha256:4235ac787f31e83c231c7c424714588d105e7ab6dbdf755ab12f286c5f93f94c
+    image: lizheming/waline:1.45.0@sha256:a31a467ec0ed95ac5ce2b1485389310031ea5fc1db30813b7117a3d7af7b8920
     restart: unless-stopped
     depends_on:
       waline-db:
